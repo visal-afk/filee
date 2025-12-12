@@ -45,7 +45,7 @@
             {
                 Console.WriteLine("Enter folder name to delete: ");
                 string folderName = Console.ReadLine();
-                if (Directory.Exists(folderName))
+                if (Directory.Exists($"C:\\Users\\movsu_vv44\\Desktop\\{folderName}"))
                 {
                     Directory.Delete($"C:\\Users\\movsu_vv44\\Desktop\\{folderName}");
                     Console.WriteLine("Folder deleted successfully.");
@@ -59,7 +59,7 @@
             {
                 Console.WriteLine("Enter file name to delete: ");
                 string fileName = Console.ReadLine();
-                if (File.Exists(fileName))
+                if (File.Exists($"C:\\Users\\movsu_vv44\\Desktop\\{fileName}"))
                 {
                     File.Delete($"C:\\Users\\movsu_vv44\\Desktop\\{fileName}");
                     Console.WriteLine("File deleted successfully.");
@@ -73,7 +73,7 @@
             {
                 Console.WriteLine("Enter file name to view: ");
                 string fileName = Console.ReadLine();
-                if (File.Exists(fileName))
+                if (File.Exists($"C:\\Users\\movsu_vv44\\Desktop\\{fileName}"))
                 {
                     string content = File.ReadAllText($"C:\\Users\\movsu_vv44\\Desktop\\{fileName}");
                     Console.WriteLine("File content:");
@@ -88,7 +88,7 @@
             {
                 Console.WriteLine("Enter file name to add content: ");
                 string fileName = Console.ReadLine();
-                if (File.Exists(fileName))
+                if (File.Exists($"C:\\Users\\movsu_vv44\\Desktop\\{fileName}"))
                 {
                     Console.WriteLine("Enter content to add: ");
                     string contentToAdd = Console.ReadLine();
